@@ -1,0 +1,73 @@
+{
+  "$schema": "https://getbb.app/schemas/marketplace-v2.schema.json",
+  "schemaVersion": 2,
+  "name": "walduae101",
+  "displayName": "Walduae Cloudroom Suite",
+  "description": "Custom Cloudroom plugins with 1-click GitHub auto-updates: Command Center (Executive GM board) and Chat Personas (Codex/Antigravity/Claude UI, Prompt Enhancer, Follow-ups, Ponytail, Studio sounds, and Auto-Update Bar).",
+  "categories": [
+    {
+      "id": "tasks-and-workflows",
+      "displayName": "Tasks & Workflows",
+      "description": "Autonomous Executive GM mission board, Swarms, and governance shields."
+    },
+    {
+      "id": "themes-and-appearance",
+      "displayName": "Themes & Appearance",
+      "description": "Full UI/chat personas, font scaling, previews, and studio notification sounds."
+    }
+  ],
+  "plugins": [
+    {
+      "id": "command-center",
+      "displayName": "Command Center",
+      "description": "Autonomous Executive GM board for Cloudroom with unified portfolio goals, Swarms, Executive & Zero-Restart Shields, evidence previews, standalone self-update bar, and bilingual EN/AR UI.",
+      "icon": "Compass",
+      "tags": [
+        "command-center",
+        "executive-gm",
+        "autopilot",
+        "swarm",
+        "governance",
+        "arabic",
+        "bilingual"
+      ],
+      "author": {
+        "name": "walduae101",
+        "github": "walduae101"
+      },
+      "category": "tasks-and-workflows",
+      "source": {
+        "git": {
+          "url": "https://github.com/walduae101/room-plugin-command-center.git",
+          "range": "^1.0.0"
+        }
+      }
+    },
+    {
+      "id": "chat-personas",
+      "displayName": "Chat Personas",
+      "description": "Switch full Cloudroom UI and chat between Codex, Antigravity, and Claude with Prompt Enhancer v2, Follow-ups v2, Ponytail, Studio sounds, and 1-click GitHub Auto-Update Bar.",
+      "icon": "Palette",
+      "tags": [
+        "codex",
+        "antigravity",
+        "claude",
+        "personas",
+        "auto-update",
+        "sounds",
+        "followups"
+      ],
+      "author": {
+        "name": "walduae101",
+        "github": "walduae101"
+      },
+      "category": "themes-and-appearance",
+      "source": {
+        "git": {
+          "url": "https://github.com/walduae101/room-plugin-chat-personas.git",
+          "range": "^1.0.0"
+        }
+      }
+    }
+  ]
+}

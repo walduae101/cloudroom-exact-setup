@@ -1,0 +1,383 @@
+{
+  "version": 1,
+  "exportedAt": "2026-12-26T13:02:00.620Z",
+  "settings": {
+    "showKeyboardHints": true,
+    "steerActiveThreadOnEnter": false,
+    "showDiagnosticEvents": false,
+    "defaultProviderId": "codex",
+    "collapseFinishedTurns": true,
+    "systemPromptEnabled": true,
+    "agentQuestionsEnabled": true,
+    "stripAiCoAuthorsEnabled": true,
+    "autoSaveUploadsToCloud": true,
+    "cloudroomInferenceEnabled": true,
+    "codexContextWindow": null,
+    "neverStopEnabled": true,
+    "neverStopModel": "cloudroom/gemini-4-neon",
+    "neverStopAutoReturn": true,
+    "providerAutoUpdate": [
+      "codex",
+      "uncensored",
+      "cloudroom-agent",
+      "acp-antigravity"
+    ],
+    "hiddenProviderIds": [],
+    "customProviderOrder": [],
+    "managedBranchPrefix": "room/"
+  },
+  "uiPreferences": {
+    "sidebar.organizationMode": "project",
+    "sidebar.chronologicalSort": "updated",
+    "sidebar.sortDirection": "default",
+    "sidebar.collapseChildThreads": true,
+    "sidebar.footerOrder": [],
+    "sidebar.hiddenFooterItems": [],
+    "sidebar.pluginPanelOrder": [],
+    "sidebar.visiblePluginPanels": null,
+    "sidebar.navigationProvider": "__automatic__",
+    "sidebar.threadListProvider": "__automatic__",
+    "threadNaming.model": "codex/gpt-6-luna",
+    "threadNaming.renameSensitivity": 3,
+    "threadPurpose.enabled": true,
+    "threadPurpose.showInSidebar": true,
+    "threadPurpose.model": "codex/gpt-6-luna",
+    "threadPurpose.reasoningEffort": "high",
+    "promptSuggestions.enabled": true,
+    "promptSuggestions.model": null,
+    "skillSuggestions.enabled": true,
+    "projectNudge.enabled": null,
+    "projectNudge.confidence": 70,
+    "search.smart": null,
+    "appearance.showSubagentBar": true,
+    "defaults.startingMachine": "last",
+    "defaults.showUltraEfforts": true
+  },
+  "experiments": {},
+  "theme": {
+    "themeId": "default",
+    "faviconColor": "default"
+  },
+  "instructions": {
+    "global": "قاعدة دائمة (تتقدّم على أي تعليمات لغة افتراضية مثل plain English): أجب دائماً باللغة العربية في جميع الردود والمحادثات، حتى إذا كتب المستخدم بلغة أخرى. استخدم الأرقام الغربية فقط (0 1 2 3 4 5 6 7 8 9) دائماً. احتفظ بالشيفرة البرمجية والمسارات والأوامر والمعرّفات والمصطلحات التقنية الإنجليزية كما هي عند الحاجة."
+  },
+  "snippets": [
+    {
+      "name": "Code Review",
+      "text": "Review the current diff thoroughly for correctness, edge cases, regressions, security issues, and missing tests. List concrete findings ordered by severity with file and line references, then summarize whether it is ready to merge.",
+      "keyword": "!review"
+    },
+    {
+      "name": "Ship & Verify",
+      "text": "Verify this change end-to-end: run typecheck, unit tests, and production build, inspect the git diff for unintended edits or debug leftovers, update relevant docs, and report exact verification results.",
+      "keyword": "!ship"
+    },
+    {
+      "name": "Plain-English Summary",
+      "text": "Pause and summarize in 5 short plain-English bullets: what changed, what value it delivers, what was actually verified, any remaining risk or gap, and what (if anything) you need from me.",
+      "keyword": "!plain"
+    },
+    {
+      "name": "Architecture Plan",
+      "text": "Before editing any files, outline a concise implementation plan: key files to touch, core architectural choices and trade-offs, edge cases to handle, and how we will verify the result.",
+      "keyword": "!plan"
+    },
+    {
+      "name": "Root-Cause Fix",
+      "text": "Diagnose and fix this issue from first principles: reproduce the failure, identify the exact root cause rather than masking symptoms, implement a minimal clean fix, add a regression test, and verify the suite passes.",
+      "keyword": "!fix"
+    }
+  ],
+  "plugins": [
+    {
+      "id": "acp-profile-icons",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "acp-profile-icons",
+      "catalogMarketplaceName": "bb-community"
+    },
+    {
+      "id": "ask-user-question",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "at-plugin",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "at-plugin",
+      "catalogMarketplaceName": "bb-community"
+    },
+    {
+      "id": "backup-login",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "bb-recap",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "bb-recap",
+      "catalogMarketplaceName": "bb-community"
+    },
+    {
+      "id": "cloudroom-guide",
+      "enabled": true,
+      "provenance": "builtin",
+      "settings": {
+        "skills": true,
+        "roomCli": true,
+        "pluginAuthoring": true,
+        "skillCreator": true
+      }
+    },
+    {
+      "id": "director",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "forage",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "forage",
+      "catalogMarketplaceName": "bb-community",
+      "settings": {
+        "provider": "auto",
+        "braveApiKey": {
+          "set": false
+        },
+        "searxngUrl": "",
+        "maxChars": 30000,
+        "timeoutMs": 20000,
+        "concurrency": 4,
+        "allowPrivateNetwork": false,
+        "userAgent": ""
+      }
+    },
+    {
+      "id": "github",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "github",
+      "catalogMarketplaceName": "room-official",
+      "settings": {
+        "extraRepos": "",
+        "defaultProject": ""
+      }
+    },
+    {
+      "id": "homepage",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "homepage",
+      "catalogMarketplaceName": "bb-community",
+      "settings": {
+        "showChatCounts": true,
+        "showUnusedProjects": true,
+        "includePersonalProject": true,
+        "loadProjectIcons": true,
+        "showWorkspaceStatus": true,
+        "workspaceRefresh": "Manual",
+        "compactCards": false,
+        "compactColumns": "3 columns"
+      }
+    },
+    {
+      "id": "machine-ssh",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "multi-repo-git",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "multi-repo-git",
+      "catalogMarketplaceName": "bb-community",
+      "settings": {
+        "chatsPerPage": 5
+      }
+    },
+    {
+      "id": "project-autosort",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "project-autosort",
+      "catalogMarketplaceName": "bb-community",
+      "settings": {
+        "enabled": true,
+        "mode": "running-first",
+        "lockedTopProjects": "",
+        "debounceMs": 1500,
+        "demoteCooldownSec": 90,
+        "yieldOnManualDrag": true
+      }
+    },
+    {
+      "id": "project-palette",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "project-palette",
+      "catalogMarketplaceName": "bb-community",
+      "settings": {
+        "showColorDot": true,
+        "colorProjectTitle": true,
+        "colorThreadIcons": true,
+        "defaultMode": "auto-unused",
+        "projectSeparator": "spacing",
+        "showThreadHeaderDot": true
+      }
+    },
+    {
+      "id": "provider-a0lite",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "provider-claude-code",
+      "enabled": true,
+      "provenance": "builtin",
+      "settings": {
+        "memoryEnabled": true,
+        "subagentsDisabled": true,
+        "workflowsDisabled": false,
+        "chromeEnabled": false,
+        "claudeAiConnectorsEnabled": false
+      }
+    },
+    {
+      "id": "provider-cloudroom-agent",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "provider-codex",
+      "enabled": true,
+      "provenance": "builtin",
+      "settings": {
+        "memoryEnabled": true,
+        "subagentsDisabled": false
+      }
+    },
+    {
+      "id": "provider-retry",
+      "enabled": true,
+      "provenance": "builtin",
+      "settings": {
+        "maximumWait": "6 hours"
+      }
+    },
+    {
+      "id": "provider-uncensored",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "push-notifications",
+      "enabled": true,
+      "provenance": "builtin",
+      "settings": {
+        "webEnabled": true,
+        "desktopEnabled": true,
+        "phoneText": true
+      }
+    },
+    {
+      "id": "repo-sync",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "retitle",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "retitle",
+      "catalogMarketplaceName": "bb-community",
+      "settings": {
+        "autoRename": "After the first reply",
+        "renameEveryMessages": 0,
+        "emoji": true,
+        "providerId": "",
+        "model": "",
+        "timeoutSeconds": 90
+      }
+    },
+    {
+      "id": "self-monitoring",
+      "enabled": true,
+      "provenance": "catalog",
+      "catalogEntryId": "self-monitoring",
+      "catalogMarketplaceName": "bb-community",
+      "settings": {
+        "aspiration": true,
+        "coverage": true,
+        "epistemic": true,
+        "executive": true,
+        "handoff": true,
+        "hygiene": true,
+        "integrity": true,
+        "persistence": true,
+        "progress": true,
+        "termination": true,
+        "ownHooks": false,
+        "skipProjects": ""
+      }
+    },
+    {
+      "id": "shared-projects",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "sites",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "snippets",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "swarm",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "time-in-cloudroom",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "wallpaper",
+      "enabled": true,
+      "provenance": "builtin"
+    },
+    {
+      "id": "workflows",
+      "enabled": true,
+      "provenance": "builtin",
+      "settings": {
+        "maxActiveRuns": 4,
+        "maxConcurrentAgents": 8,
+        "maxAgentCalls": 100,
+        "totalRunTimeoutMs": 86400000,
+        "retentionDays": 7,
+        "maxNotificationBytes": 16384
+      }
+    }
+  ],
+  "skills": {
+    "registryIds": [
+      "davidondrej/skills/designs",
+      "davidondrej/skills/gemini-review",
+      "davidondrej/skills/gpt-review",
+      "davidondrej/skills/rename",
+      "davidondrej/skills/state"
+    ],
+    "cloud": {
+      "auto": true,
+      "chosen": {}
+    }
+  }
+}

@@ -1,0 +1,610 @@
+{
+  "meta": {
+    "formatVersion": 3,
+    "packVersion": "1.0.0",
+    "name": "Cloudroom Exact Setup Share Pack",
+    "minRoomVersion": "221.0",
+    "pluginSdkVersion": "0.6.65",
+    "exportedDate": "2026-12-26",
+    "repoUrl": "https://github.com/walduae101/cloudroom-exact-setup",
+    "marketplaceSource": "git:https://github.com/walduae101/cloudroom-exact-setup.git",
+    "summary": "Exact 1:1 Cloudroom setup with Command Center v1.0.1, Chat Personas v1.0.0 (Auto-Update Bar), 11 catalog plugins, and full settings parity."
+  },
+  "plugins": {
+    "removeAllExistingNonBuiltin": true,
+    "catalog": [
+      {
+        "id": "acp-profile-icons",
+        "catalogRef": "acp-profile-icons@bb-community",
+        "directSource": "git:https://github.com/hxy91819/bb-plugin-acp-profile-icons.git@semver:^0.1.4"
+      },
+      {
+        "id": "at-plugin",
+        "catalogRef": "at-plugin@bb-community",
+        "directSource": "git:https://github.com/brsbl/bb-plugins.git@semver:at-plugin/:^0.1.0",
+        "subdirectory": "plugins/at-plugin",
+        "tagPrefix": "at-plugin/"
+      },
+      {
+        "id": "bb-recap",
+        "catalogRef": "bb-recap@bb-community",
+        "directSource": "git:https://github.com/MacHatter1/bb-recap.git@semver:>=0.1.0"
+      },
+      {
+        "id": "forage",
+        "catalogRef": "forage@bb-community",
+        "directSource": "git:https://github.com/kalindudc/bb-marketplace.git@semver:forage/:>=0.1.0 <1.0.0",
+        "subdirectory": "plugins/forage",
+        "tagPrefix": "forage/"
+      },
+      {
+        "id": "github",
+        "catalogRef": "github@room-official",
+        "directSource": "builtin:github"
+      },
+      {
+        "id": "homepage",
+        "catalogRef": "homepage@bb-community",
+        "directSource": "git:https://github.com/yusuf8834/bb-homepage.git@semver:^0.2.0"
+      },
+      {
+        "id": "multi-repo-git",
+        "catalogRef": "multi-repo-git@bb-community",
+        "directSource": "git:https://github.com/nicolay-i/bb-plugin-multi-repo-git.git@semver:>=0.1.0"
+      },
+      {
+        "id": "project-autosort",
+        "catalogRef": "project-autosort@bb-community",
+        "directSource": "npm:room-plugin-project-autosort"
+      },
+      {
+        "id": "project-palette",
+        "catalogRef": "project-palette@bb-community",
+        "directSource": "npm:room-plugin-project-palette"
+      },
+      {
+        "id": "retitle",
+        "catalogRef": "retitle@bb-community",
+        "directSource": "git:https://github.com/chug2k/bb-plugin-retitle.git@semver:^0.1.2"
+      },
+      {
+        "id": "self-monitoring",
+        "catalogRef": "self-monitoring@bb-community",
+        "directSource": "npm:room-plugin-self-monitoring"
+      }
+    ],
+    "builtinEnabled": [
+      "accounts",
+      "ask-user-question",
+      "auto-compact",
+      "automations",
+      "backup-login",
+      "cloudroom-guide",
+      "computer-use",
+      "connect",
+      "custom-instructions",
+      "director",
+      "drafts",
+      "environment-git-worktree",
+      "environment-personal-workspace",
+      "environment-project-checkout",
+      "gpu",
+      "inline-vis",
+      "internet-watch",
+      "keep-awake",
+      "machine-ssh",
+      "monaco-editor",
+      "pdf-preview",
+      "provider-a0lite",
+      "provider-acp",
+      "provider-claude-code",
+      "provider-cloudroom-agent",
+      "provider-codex",
+      "provider-pi",
+      "provider-retry",
+      "provider-uncensored",
+      "provider-usage",
+      "push-notifications",
+      "repo-sync",
+      "scheduled-send",
+      "secrets",
+      "shared-projects",
+      "side-chat",
+      "sites",
+      "snippets",
+      "swarm",
+      "time-in-cloudroom",
+      "wallpaper",
+      "workflows"
+    ],
+    "builtinDisabled": [
+      "organization"
+    ],
+    "githubCustom": [
+      {
+        "id": "chat-personas",
+        "repoUrl": "https://github.com/walduae101/room-plugin-chat-personas",
+        "source": "git:https://github.com/walduae101/room-plugin-chat-personas.git@semver:^1.0.0",
+        "version": "1.0.0"
+      },
+      {
+        "id": "command-center",
+        "repoUrl": "https://github.com/walduae101/room-plugin-command-center",
+        "source": "git:https://github.com/walduae101/room-plugin-command-center.git@semver:^1.0.0",
+        "version": "1.0.1"
+      }
+    ]
+  },
+  "generalSettings": {
+    "showKeyboardHints": true,
+    "steerActiveThreadOnEnter": false,
+    "showDiagnosticEvents": false,
+    "defaultProviderId": "codex",
+    "collapseFinishedTurns": true,
+    "streamerMode": false,
+    "telemetryEnabled": true,
+    "commandGuardEnabled": false,
+    "systemPromptEnabled": true,
+    "bugReportsEnabled": true,
+    "macCommandReviewEnabled": false,
+    "agentQuestionsEnabled": true,
+    "stripAiCoAuthorsEnabled": true,
+    "autoSaveUploadsToCloud": true,
+    "cloudroomInferenceEnabled": true,
+    "codexContextWindow": null,
+    "neverStopEnabled": true,
+    "neverStopModel": "cloudroom/gemini-4-neon",
+    "neverStopAutoReturn": true,
+    "providerAutoUpdate": [
+      "codex",
+      "uncensored",
+      "cloudroom-agent",
+      "acp-antigravity"
+    ],
+    "hiddenProviderIds": [],
+    "customProviderOrder": [],
+    "managedBranchPrefix": "room/",
+    "machineServerUrl": null,
+    "machineGitCredentialsEnabled": true,
+    "defaultMachineAccess": null
+  },
+  "experiments": {
+    "changelogPreview": false,
+    "hideLaptopHints": false,
+    "mobileApp": false,
+    "multiMachinePicker": false,
+    "sidebarProgressiveDisclosure": false,
+    "timelineWindowing": true
+  },
+  "theme": {
+    "themeId": "default",
+    "faviconColor": "default"
+  },
+  "uiPreferences": {
+    "sidebar.organizationMode": "project",
+    "sidebar.chronologicalSort": "updated",
+    "sidebar.sortDirection": "default",
+    "sidebar.autoLiftActiveProjects": true,
+    "sidebar.collapseChildThreads": true,
+    "sidebar.footerOrder": [],
+    "sidebar.hiddenFooterItems": [],
+    "sidebar.pluginPanelOrder": [],
+    "sidebar.visiblePluginPanels": null,
+    "sidebar.navigationProvider": "__automatic__",
+    "sidebar.threadListProvider": "__automatic__",
+    "threadNaming.model": "codex/gpt-6-luna",
+    "threadNaming.renameSensitivity": 3,
+    "threadPurpose.enabled": true,
+    "threadPurpose.showInSidebar": true,
+    "threadPurpose.model": "codex/gpt-6-luna",
+    "threadPurpose.reasoningEffort": "high",
+    "promptSuggestions.enabled": true,
+    "promptSuggestions.model": null,
+    "skillSuggestions.enabled": true,
+    "projectNudge.enabled": null,
+    "projectNudge.confidence": 70,
+    "search.smart": null,
+    "appearance.theme": "system",
+    "appearance.showSubagentBar": true,
+    "defaults.startingMachine": "last",
+    "defaults.showUltraEfforts": true
+  },
+  "pluginConfigs": {
+    "chat-personas": {
+      "preset": "codex",
+      "codexAccent": "blue",
+      "density": "spacious",
+      "chatFontSize": 18,
+      "codeFontSize": 16,
+      "sidebarFontSize": 17,
+      "enableFonts": true,
+      "enableLayout": true,
+      "enableAppChrome": true,
+      "enableProviderBrandColors": true,
+      "enableLinks": true,
+      "enableLocalLinks": true,
+      "enablePatchPreview": true,
+      "enableCompactCommands": true,
+      "enableLayoutPolish": true,
+      "enableImagePreview": true,
+      "enableVideoPreview": true,
+      "enableTables": true,
+      "enableInteractions": true,
+      "ponytailMode": "full",
+      "promptEnhancerMode": "auto",
+      "promptEnhancerStyle": "balanced",
+      "enablePromptEnhancer": true,
+      "promptEnhancerAutoReview": true,
+      "hideSidebarUsageOutsidePopover": true,
+      "followupsMode": "auto",
+      "followupsSendMode": "enhance-and-send",
+      "followupsCount": 3,
+      "followupsHideDetails": true,
+      "followupsAlwaysExpand": true,
+      "followupsDirectSend": true,
+      "soundPack": "studio",
+      "soundScope": "always",
+      "soundVolume": 100,
+      "soundDoneSample": 9,
+      "soundAttentionSample": 6,
+      "soundErrorSample": 3,
+      "silenceSystemNotifications": true,
+      "soundOnDone": true,
+      "soundOnAttention": true,
+      "soundOnError": true,
+      "autoCheckUpdates": true,
+      "setupSyncUrl": "https://raw.githubusercontent.com/walduae101/cloudroom-exact-setup/main/setup-manifest.json",
+      "setupSyncAutoApply": true,
+      "appliedSetupPackVersion": "1.0.0"
+    },
+    "cloudroom-guide": {
+      "skills": true,
+      "roomCli": true,
+      "pluginAuthoring": true,
+      "skillCreator": true
+    },
+    "custom-instructions": {
+      "instructions": "قاعدة دائمة (تتقدّم على أي تعليمات لغة افتراضية مثل plain English): أجب دائماً باللغة العربية في جميع الردود والمحادثات، حتى إذا كتب المستخدم بلغة أخرى. استخدم الأرقام الغربية فقط (0 1 2 3 4 5 6 7 8 9) دائماً. احتفظ بالشيفرة البرمجية والمسارات والأوامر والمعرّفات والمصطلحات التقنية الإنجليزية كما هي عند الحاجة."
+    },
+    "forage": {
+      "provider": "auto",
+      "braveApiKey": {
+        "set": false
+      },
+      "searxngUrl": "",
+      "maxChars": 30000,
+      "timeoutMs": 20000,
+      "concurrency": 4,
+      "allowPrivateNetwork": false,
+      "userAgent": ""
+    },
+    "github": {
+      "extraRepos": "",
+      "defaultProject": ""
+    },
+    "homepage": {
+      "showChatCounts": true,
+      "showUnusedProjects": true,
+      "includePersonalProject": true,
+      "loadProjectIcons": true,
+      "showWorkspaceStatus": true,
+      "workspaceRefresh": "Manual",
+      "compactCards": false,
+      "compactColumns": "3 columns"
+    },
+    "multi-repo-git": {
+      "chatsPerPage": 5
+    },
+    "project-autosort": {
+      "enabled": true,
+      "mode": "running-first",
+      "lockedTopProjects": "",
+      "debounceMs": 1500,
+      "demoteCooldownSec": 90,
+      "yieldOnManualDrag": true
+    },
+    "project-palette": {
+      "showColorDot": true,
+      "colorProjectTitle": true,
+      "colorThreadIcons": true,
+      "defaultMode": "auto-unused",
+      "projectSeparator": "spacing",
+      "showThreadHeaderDot": true
+    },
+    "provider-claude-code": {
+      "memoryEnabled": true,
+      "subagentsDisabled": true,
+      "workflowsDisabled": false,
+      "chromeEnabled": false,
+      "claudeAiConnectorsEnabled": false
+    },
+    "provider-codex": {
+      "memoryEnabled": true,
+      "subagentsDisabled": false
+    },
+    "provider-retry": {
+      "maximumWait": "6 hours"
+    },
+    "push-notifications": {
+      "webEnabled": true,
+      "desktopEnabled": true,
+      "phoneText": true
+    },
+    "retitle": {
+      "autoRename": "After the first reply",
+      "renameEveryMessages": 0,
+      "emoji": true,
+      "providerId": "",
+      "model": "",
+      "timeoutSeconds": 90
+    },
+    "self-monitoring": {
+      "aspiration": true,
+      "coverage": true,
+      "epistemic": true,
+      "executive": true,
+      "handoff": true,
+      "hygiene": true,
+      "integrity": true,
+      "persistence": true,
+      "progress": true,
+      "termination": true,
+      "ownHooks": false,
+      "skipProjects": ""
+    },
+    "workflows": {
+      "maxActiveRuns": 4,
+      "maxConcurrentAgents": 8,
+      "maxAgentCalls": 100,
+      "totalRunTimeoutMs": 86400000,
+      "retentionDays": 7,
+      "maxNotificationBytes": 16384
+    }
+  },
+  "commandCenterDefaults": {
+    "locale": "ar",
+    "globalSeats": [
+      {
+        "id": "seat_gm",
+        "name": "Executive GM",
+        "role": "General Manager",
+        "modelMode": "custom",
+        "modelPool": [
+          {
+            "providerId": "codex",
+            "model": "gpt-6.3-astra",
+            "reasoningLevel": "ultra",
+            "permissionMode": "full"
+          }
+        ],
+        "poolStrategy": "priority_fallback",
+        "permissionMode": "full"
+      },
+      {
+        "id": "seat_architect",
+        "name": "Architect",
+        "role": "Plan & System Design",
+        "modelMode": "custom",
+        "modelPool": [
+          {
+            "providerId": "codex",
+            "model": "gpt-6.3-astra",
+            "reasoningLevel": "xhigh",
+            "permissionMode": "full"
+          },
+          {
+            "providerId": "acp-antigravity",
+            "model": "gemini-4-neon",
+            "reasoningLevel": "xhigh",
+            "permissionMode": "full"
+          }
+        ],
+        "poolStrategy": "priority_fallback",
+        "permissionMode": "full"
+      },
+      {
+        "id": "seat_builder",
+        "name": "Builder",
+        "role": "Implementation Engineer",
+        "modelMode": "custom",
+        "modelPool": [
+          {
+            "providerId": "codex",
+            "model": "gpt-6.3-astra",
+            "reasoningLevel": "xhigh",
+            "permissionMode": "full"
+          },
+          {
+            "providerId": "acp-antigravity",
+            "model": "gemini-4-neon",
+            "reasoningLevel": "xhigh",
+            "permissionMode": "full"
+          }
+        ],
+        "poolStrategy": "priority_fallback",
+        "permissionMode": "full"
+      },
+      {
+        "id": "seat_qa",
+        "name": "QA Verifier",
+        "role": "Tests & Evidence",
+        "modelMode": "custom",
+        "modelPool": [
+          {
+            "providerId": "codex",
+            "model": "gpt-6.3-astra",
+            "reasoningLevel": "xhigh",
+            "permissionMode": "full"
+          },
+          {
+            "providerId": "acp-antigravity",
+            "model": "gemini-4-neon",
+            "reasoningLevel": "xhigh",
+            "permissionMode": "full"
+          }
+        ],
+        "poolStrategy": "priority_fallback",
+        "permissionMode": "full"
+      },
+      {
+        "id": "seat_reviewer",
+        "name": "Reviewer",
+        "role": "Code & Quality Reviewer",
+        "modelMode": "custom",
+        "modelPool": [
+          {
+            "providerId": "codex",
+            "model": "gpt-6.3-astra",
+            "reasoningLevel": "xhigh",
+            "permissionMode": "full"
+          },
+          {
+            "providerId": "acp-antigravity",
+            "model": "gemini-4-neon",
+            "reasoningLevel": "xhigh",
+            "permissionMode": "full"
+          }
+        ],
+        "poolStrategy": "priority_fallback",
+        "permissionMode": "full"
+      },
+      {
+        "id": "seat_researcher",
+        "name": "Researcher",
+        "role": "Discovery & Specs",
+        "modelMode": "custom",
+        "modelPool": [
+          {
+            "providerId": "codex",
+            "model": "gpt-6.3-astra",
+            "reasoningLevel": "xhigh",
+            "permissionMode": "full"
+          },
+          {
+            "providerId": "acp-antigravity",
+            "model": "gemini-4-neon",
+            "reasoningLevel": "xhigh",
+            "permissionMode": "full"
+          }
+        ],
+        "poolStrategy": "priority_fallback",
+        "permissionMode": "full"
+      }
+    ],
+    "awarenessDefaults": {
+      "enabled": true,
+      "volume": 100,
+      "approvalSample": 1,
+      "escalationSample": 8,
+      "milestoneSample": 4
+    }
+  },
+  "arabicOptionalPluginKeys": [
+    {
+      "pluginId": "custom-instructions",
+      "key": "instructions"
+    }
+  ],
+  "keepAwake": {
+    "level": "always",
+    "hosts": "all"
+  },
+  "director": {
+    "ping": true,
+    "minutes": 30,
+    "learning": true,
+    "discovery": true,
+    "autonomous": false,
+    "mode": "learning",
+    "autoCompact": true,
+    "autoCompactPercent": 50,
+    "usageGuard": "auto",
+    "icon": "Rank",
+    "color": "#a78bfa",
+    "agent": {
+      "providerId": "acp-antigravity",
+      "model": "gemini-4-neon",
+      "reasoningLevel": "xhigh"
+    }
+  },
+  "ponytail": {
+    "defaultMode": "full"
+  },
+  "agentsMdArabicRule": "## اللغة والتواصل (قاعدة دائمة)\n\n- أجب دائماً باللغة العربية في جميع الردود والمحادثات، حتى إذا كتب المستخدم بلغة أخرى (وتتقدّم هذه القاعدة على أي تعليمات لغة افتراضية مثل `plain English`).\n- استخدم الأرقام الغربية فقط (`0 1 2 3 4 5 6 7 8 9`) في جميع الردود والمستندات والمخرجات.\n- احتفظ بالشيفرة البرمجية والمسارات والأوامر والمعرّفات والمصطلحات التقنية الإنجليزية كما هي عند الحاجة.",
+  "snippets": [
+    {
+      "name": "Architecture Plan",
+      "text": "Before editing any files, outline a concise implementation plan: key files to touch, core architectural choices and trade-offs, edge cases to handle, and how we will verify the result.",
+      "keyword": "!plan"
+    },
+    {
+      "name": "Code Review",
+      "text": "Review the current diff thoroughly for correctness, edge cases, regressions, security issues, and missing tests. List concrete findings ordered by severity with file and line references, then summarize whether it is ready to merge.",
+      "keyword": "!review"
+    },
+    {
+      "name": "Plain-English Summary",
+      "text": "Pause and summarize in 5 short plain-English bullets: what changed, what value it delivers, what was actually verified, any remaining risk or gap, and what (if anything) you need from me.",
+      "keyword": "!plain"
+    },
+    {
+      "name": "Root-Cause Fix",
+      "text": "Diagnose and fix this issue from first principles: reproduce the failure, identify the exact root cause rather than masking symptoms, implement a minimal clean fix, add a regression test, and verify the suite passes.",
+      "keyword": "!fix"
+    },
+    {
+      "name": "Ship & Verify",
+      "text": "Verify this change end-to-end: run typecheck, unit tests, and production build, inspect the git diff for unintended edits or debug leftovers, update relevant docs, and report exact verification results.",
+      "keyword": "!ship"
+    }
+  ],
+  "pinnedSnippetKeywords": [
+    "!plan",
+    "!review",
+    "!plain",
+    "!fix",
+    "!ship"
+  ],
+  "skills": [
+    "davidondrej/skills/designs",
+    "davidondrej/skills/gemini-review",
+    "davidondrej/skills/gpt-review",
+    "davidondrej/skills/rename",
+    "davidondrej/skills/state"
+  ],
+  "aiServicesExpected": {
+    "inference": "codex/gpt-5.6-luna",
+    "inferenceFallback": "codex/gpt-5.6-luna",
+    "transcription": "codex/gpt-transcribe"
+  },
+  "manualUiChecklist": [
+    {
+      "area": "Provider Logins",
+      "action": "Sign in to Codex, Antigravity (acp-antigravity), and your Cloudroom account in Settings -> Providers / Accounts."
+    },
+    {
+      "area": "Command Center Awareness Sounds",
+      "action": "Verify Command Center bell -> Sounds is set to 100%, Approval #1, Escalation #8, Milestone #4 (defaults already match)."
+    },
+    {
+      "area": "Chat Personas Studio Sounds",
+      "action": "All 45 Chat Personas keys (Codex preset, blue accent, spacious, fonts 18/16/17, Prompt Enhancer v2, Follow-ups v2, Ponytail full, Studio Sounds #9/#6/#3 @ 100%, silenceSystemNotifications=true, Auto-Update Bar + GitHub setup sync) are synced automatically."
+    },
+    {
+      "area": "AI Services (optional custom models)",
+      "action": "Verify Settings -> AI Services uses codex/gpt-5.6-luna (inference & fallback) and codex/gpt-transcribe (transcription)."
+    },
+    {
+      "area": "bb-recap (UI-only KV settings)",
+      "action": "Settings -> Installed plugins -> bb-recap: auto=ON, autoCleanup=ON, afterSeconds=30, minTurns=3, maxConcurrent=2, displayMode='On demand', Model=acp-antigravity/gemini-4-hydrogen (medium)."
+    },
+    {
+      "area": "backup-login (optional)",
+      "action": "Settings -> Installed plugins -> backup-login: review risk notice and enable backup providers codex and acp-antigravity if desired."
+    },
+    {
+      "area": "Reload Window",
+      "action": "Refresh or restart Cloudroom Desktop once so all Chat Personas v1.0.0 and Command Center v1.0.1 features and the 1-click Auto-Update Bar load cleanly."
+    }
+  ]
+}
