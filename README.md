@@ -1,49 +1,23 @@
-# Cloudroom Exact Setup Share Pack (`v1.0.0`)
+# This setup pack has moved to Executive UI
 
-Replicate the exact Cloudroom plugin suite, settings, values, and **1-click GitHub Auto-Update Bar** — without ever uninstalling or re-installing plugins on future updates.
+**Use [Executive UI](https://github.com/walduae101/Executive-UI) instead.** It gives your Cloudroom the same look with one setup file, keeps the plugins and settings you have, and brings [Executive Center](https://github.com/walduae101/room-plugin-executive-center), the new name of our Command Center.
 
-## What Gets Installed & Synced
+**Please do not run `apply-setup.mjs` from this repository any more**, also not with `--sync-update`. It removes your other plugins, and it installs or switches on the old Command Center beside Executive Center.
 
-- **Full Clean Conflict-Free First Install (`removeAllExistingNonBuiltin: true`):** Backs up your existing setup first, removes all pre-existing non-builtin plugins to prevent conflicts, then installs the exact suite.
-- **`2` Custom Plugins (tracking GitHub semver releases for automatic updates):**
-  - [room-plugin-command-center](https://github.com/walduae101/room-plugin-command-center) (`^1.0.0`) — Autonomous Executive GM mission board, Swarms, Executive & Zero-Restart Shields, bilingual `EN / AR` switcher (`EN / عربي`), and standalone self-update bar.
-  - [room-plugin-chat-personas](https://github.com/walduae101/room-plugin-chat-personas) (`^1.0.0`) — Codex / Antigravity / Claude UI & chat personas, redesigned sidebar, fonts (`18/16/17`), Prompt Enhancer v2, Follow-ups v2, Ponytail (`full`), Studio awareness sounds (`100%`, `#9/#6/#3`), and unified **1-click Auto-Update Bar**.
-- **`11` Exact Catalog Plugins:** `acp-profile-icons`, `at-plugin`, `bb-recap`, `forage`, `github`, `homepage`, `multi-repo-git`, `project-autosort`, `project-palette`, `retitle`, `self-monitoring`.
-- **`42` Builtin Plugins Enabled** (`sites` enabled), `organization` disabled.
-- **Exact Values:** `26` general settings, `6` experiments, theme (`default`), `27` non-personal UI preferences, `116` keys across `16` plugin configs (**`45` keys** in `chat-personas` including auto-update sync), `command-center` defaults (`locale` + `6` global agent seats), `keep-awake`, `director`, `5` pinned snippets, `5` registry skills, `ponytail` (`full`), and optional Arabic + Western `0-9` rule.
+If you installed this pack before, nothing breaks and nothing changes by itself. When you want to move, follow [the steps of Executive UI](https://github.com/walduae101/Executive-UI#install). At its first start Executive Center copies the projects, results and settings of your board and turns the old plugin off.
 
-## Quick Start for Friends (AI Agent)
+The other files stay here only because existing installations still read them. They get no more updates.
 
-Give your AI agent (`Cloudroom`, `Antigravity`, `Codex`, or `Claude Code`) this link:
+<div dir="rtl">
 
-```text
-https://github.com/walduae101/cloudroom-exact-setup
-```
+## انتقلت هذه الحزمة إلى Executive UI
 
-And paste:
+**استعمل [Executive UI](https://github.com/walduae101/Executive-UI/blob/main/README.ar.md) بدلًا منها.** يعطي Cloudroom عندك الشكل نفسه بملف واحد، ويبقي إضافاتك وإعداداتك، ومعه [Executive Center](https://github.com/walduae101/room-plugin-executive-center)، وهو الاسم الجديد لإضافتنا Command Center.
 
-```text
-Clone https://github.com/walduae101/cloudroom-exact-setup, read AI-AGENT-INSTRUCTIONS.md carefully, and run apply-setup.mjs to match my Cloudroom 1:1. Remove all pre-existing non-builtin plugins first to avoid conflicts. Preview with --dry-run first, pause when Cloudroom Desktop prompts for approval, and finish with --verify-only (must pass 16/16).
-```
+**لا تشغّل `apply-setup.mjs` من هذا المستودع بعد الآن**، ولا مع `--sync-update`. يزيل السكربت إضافاتك الأخرى، ويثبّت Command Center القديمة أو يشغّلها بجانب Executive Center.
 
-*(For English default UI without the Arabic instruction rule, add `Use --skip-arabic-instructions.`)*
+إن ثبّت الحزمة من قبل فلن يتعطل شيء ولن يتغيّر شيء وحده. ومتى أردت الانتقال فاتبع خطوات Executive UI. ينسخ Executive Center عند أول تشغيل مشاريع لوحتك ونتائجها وإعداداتها، ثم يوقف الإضافة القديمة.
 
-## Ongoing Updates (Zero Reinstall Required)
+بقيت الملفات الأخرى هنا لأن النسخ المثبّتة ما زالت تقرؤها، ولن تُحدَّث بعد الآن.
 
-Once installed, **Chat Personas** checks GitHub releases and this repo's `setup-manifest.json` every 30 minutes. Whenever a new release is pushed, a sleek top pill appears:
-
-`● Update ready · command-center v1.0.2 · Running agents resume automatically. [Update now]`
-
-Clicking **`Update now`** updates plugins in-place and applies safe non-destructive settings deltas without removing plugins or touching accounts, projects, threads, or databases.
-
-You can also add the custom marketplace directly:
-
-```sh
-room-cli marketplace add git:https://github.com/walduae101/cloudroom-exact-setup.git
-```
-
-## Non-Destructive CLI Sync
-
-```sh
-node apply-setup.mjs --sync-update
-```
+</div>
